@@ -483,7 +483,7 @@ function buildMsgTemplate(k) {
   if (isAtBranch) {
     return (
       `Merhaba ${ad},\n\n` +
-      `Siparişiniz (${sip}) Aras Kargo *${sube}* şubesine ulaşmıştır.\n\n` +
+      `Siparişiniz (${sip})  Kargo *${sube}* şubesine ulaşmıştır.\n\n` +
       `Kargonuz şubede beklemektedir.\n` +
       `Gecikme yaşamamak için lütfen en kısa sürede şubeden teslim alınız.\n\n` +
       `Google'da Aras Kargo *${sube}* şube ismini aratarak konumunu görebilirsiniz.\n\n` +
@@ -495,7 +495,7 @@ function buildMsgTemplate(k) {
     `Merhaba ${ad},\n\n` +
     `Siparişinizin kargo takip numarası: *${sip}*\n\n` +
     `Güncel durum: *${sonuc}*\n\n` +
-    `Aras Kargo resmi sitesinden takip edebilirsiniz: https://www.araskargo.com.tr\n\n` +
+    `Aras Kargo resmi sitesinden takip edebilirsiniz: https://kargotakip.araskargo.com.tr/mainpage.aspx?code=${sip}\n\n` +
     `İyi günler dileriz 🙏`
   );
 }
